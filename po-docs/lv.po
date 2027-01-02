@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libguestfs 1.61.6\n"
 "Report-Msgid-Bugs-To: guestfs@lists.libguestfs.org\n"
 "POT-Creation-Date: 2026-12-01 12:21+0000\n"
-"PO-Revision-Date: 2026-12-15 09:47+0000\n"
+"PO-Revision-Date: 2026-12-30 12:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/libguestfs-docs-master/lv/>\n"
@@ -2194,8 +2194,8 @@ msgid ""
 "Inject an ssh key so the given C<USER> will be able to log in over ssh "
 "without supplying a password.  The C<USER> must exist already in the guest."
 msgstr ""
-"Ievietot ssh atslēgu, lai norādītais C<USER> varētu pieteikties caur ssh bez "
-"paroles.  C<USER> viesī jau jāeksistē."
+"Ievietot ssh atslēgu, lai norādītais C<USER> varētu pierakstīties caur ssh "
+"bez paroles.  C<USER> viesī jau jāeksistē."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:493
@@ -6537,7 +6537,7 @@ msgid ""
 "without actually downloading them.)"
 msgstr ""
 "Jums ir diska tēls citā sistēmā, kam piekļuvei vajadzīga bibliotēka / HTTP / "
-"REST / patentēta API, vai kas ir kaut kā saspiests vai arhivēts.  (Viens "
+"REST / īpašnieka API, vai kas ir kaut kā saspiests vai arhivēts.  (Viens "
 "piemērs būtu attāla piekļuve OpenStack glance tēliem, tos faktiski "
 "nelejupielādējot.)"
 
@@ -6570,7 +6570,7 @@ msgid ""
 "you can easily write plugins against the API which will continue to work in "
 "future."
 msgstr ""
-"nbdkit ir licencēts liberāli, tāpēc to var saistīt ar patentētām bibliotēkām "
+"nbdkit ir licencēts liberāli, tāpēc to var saistīt ar īpašnieka bibliotēkām "
 "un kodu vai iekļaut tajos.  Tam ir arī vienkārša, stabila spraudņu API, "
 "tāpēc var viegli rakstīt spraudņus šai API, kas turpinās darboties arī "
 "nākotnē."
@@ -6621,7 +6621,7 @@ msgid ""
 "L<guestfs(3)/REMOTE STORAGE>."
 msgstr ""
 "Ja jums ir pietiekami jauna qemu un libguestfs versija, šim diska tēlam, "
-"iespējams, var piekļūt attāli caur HTTPS vai ssh.  Skatiet L<guestfs(3)/"
+"iespējams, var piekļūt attālināti caur HTTPS vai ssh.  Skatiet L<guestfs(3)/"
 "ATTĀLĀ KRĀTUVE>."
 
 #. type: textblock
@@ -6630,8 +6630,8 @@ msgid ""
 "Use VMware’s proprietary vdiskmanager tool to convert the image to raw "
 "format."
 msgstr ""
-"Izmantojiet VMware patentēto rīku vdiskmanager, lai pārveidotu tēlu raw "
-"formātā."
+"Izmantojiet VMware rīku vdiskmanager (īpašnieka programmatūra), lai "
+"pārveidotu tēlu raw formātā."
 
 #. type: textblock
 #: docs/guestfs-faq.pod:737
@@ -6639,7 +6639,7 @@ msgid ""
 "Use nbdkit with the proprietary VDDK plugin to live export the disk image as "
 "an NBD source.  This should allow you to read and write the VMDK file."
 msgstr ""
-"Izmantojiet nbdkit ar patentēto VDDK spraudni, lai tiešsaistē eksportētu "
+"Izmantojiet nbdkit ar īpašnieka VDDK spraudni, lai tiešsaistē eksportētu "
 "diska tēlu kā NBD avotu.  Tam vajadzētu ļaut lasīt un rakstīt VMDK datni."
 
 #. type: =head2
@@ -7021,8 +7021,8 @@ msgstr ""
 msgid ""
 "Can I use libguestfs in my proprietary / closed source / commercial program?"
 msgstr ""
-"Vai varu izmantot libguestfs savā patentētajā / slēgtā pirmkoda / "
-"komerciālajā programmā?"
+"Vai varu izmantot libguestfs savā īpašnieka / slēgtā pirmkoda / komerciālajā "
+"programmā?"
 
 #. type: textblock
 #: docs/guestfs-faq.pod:896
@@ -12933,7 +12933,7 @@ msgid ""
 "to change the architecture back to 32 or 64 bit."
 msgstr ""
 "Šajā brīdī var izmantot standarta gdb paņēmienus, piem., nospiest C<^C>, lai "
-"pārtrauktu sāknēšanu, un C<bt>, lai iegūtu steka trasējumu, iestatīt "
+"pārtrauktu sāknēšanu, un C<bt>, lai iegūtu steka izsekojumu, iestatīt "
 "pārtraukumpunktus u. c.  Ņemiet vērā, ka, pārejot no BIOS uz Linux kodolu, "
 "arhitektūru vajadzēs mainīt atpakaļ uz 32 vai 64 bitiem."
 
@@ -14199,7 +14199,7 @@ msgstr "kādi bija sāknēšanas ziņojumi pēdējā sāknēšanas reizē"
 #. type: textblock
 #: docs/guestfs-recipes.pod:442
 msgid "listing who was logged in recently"
-msgstr "kas nesen bija pieteicies"
+msgstr "kas nesen bija pierakstījies"
 
 #. type: textblock
 #: docs/guestfs-recipes.pod:446
@@ -14764,7 +14764,7 @@ msgid ""
 "prompt the next time you log in which you can use to bypass any security:"
 msgstr ""
 "Tālāk dotajā saitē ir viens paņēmiens Administrator paroles noņemšanai no "
-"Windows VM vai, precīzāk, tas nākamajā pieteikšanās reizē dod komandu "
+"Windows VM vai, precīzāk, tas nākamajā pierakstīšanās reizē dod komandu "
 "uzvedni, ar kuru var apiet jebkādu drošību:"
 
 #. type: textblock
@@ -27151,8 +27151,8 @@ msgid ""
 "deleted files."
 msgstr ""
 "Lejupielādēt datņu sistēmas datu blokus no dotā nodalījuma.  Lejupielādēt "
-"patvaļīgas datnes pēc inode numura.  Izgūt visas datnes no datņu sistēmas, "
-"ieskaitot dzēstās datnes."
+"patvaļīgas datnes pēc i-mezgla numura.  Izgūt visas datnes no datņu "
+"sistēmas, ieskaitot dzēstās datnes."
 
 #. type: textblock
 #: docs/guestfs-release-notes-1.34.pod:268
@@ -27197,7 +27197,7 @@ msgstr "C<ntfscat_i>"
 #. type: textblock
 #: docs/guestfs-release-notes-1.34.pod:284
 msgid "Download NTFS file by inode number (Matteo Cafasso)."
-msgstr "Lejupielādēt NTFS datni pēc inode numura (Matteo Cafasso)."
+msgstr "Lejupielādēt NTFS datni pēc i-mezgla numura (Matteo Cafasso)."
 
 #. type: =item
 #: docs/guestfs-release-notes-1.34.pod:286
@@ -28769,7 +28769,7 @@ msgstr "C<guestfs_find_inode>"
 #. type: textblock
 #: docs/guestfs-release-notes-1.36.pod:190
 msgid "Find files by inode number (Matteo Cafasso)."
-msgstr "Atrast datnes pēc inode numura (Matteo Cafasso)."
+msgstr "Atrast datnes pēc i-mezgla numura (Matteo Cafasso)."
 
 #. type: =item
 #: docs/guestfs-release-notes-1.36.pod:192
@@ -30474,8 +30474,8 @@ msgid ""
 "Certain OCaml features in OCaml E<ge> 4.01 are used throughout the code, "
 "including replacing ‘{ field = field }’ with ‘{ field }’."
 msgstr ""
-"Visā kodā tiek izmantoti noteikti OCaml E<ge> 4.01 līdzekļi, tostarp "
-"‘{ field = field }’ aizstāšana ar ‘{ field }’."
+"Visā kodā tiek izmantoti noteikti OCaml E<ge> 4.01 līdzekļi, tostarp „{ "
+"field = field }” aizstāšana ar „{ field }”."
 
 #. type: textblock
 #: docs/guestfs-release-notes-1.38.pod:330
@@ -36250,7 +36250,7 @@ msgid ""
 "looping."
 msgstr ""
 "Mainījām, kā tiek apstrādātas libvirt izsaukuma C<virDomainDestroyFlags> "
-"kļūdas, izslēdzot palīgsistēmu.  Ja ir kļūda, kļūdas ziņojums tagad tiek "
+"kļūdas, atspējojot palīgsistēmu.  Ja ir kļūda, kļūdas ziņojums tagad tiek "
 "izdrukāts, ja iespējota atkļūdošana (bet tā joprojām nav fatāla).  Turklāt "
 "starp atkārtojumiem guļam, nevis aizņemti cikliski gaidām."
 
@@ -39431,8 +39431,8 @@ msgid ""
 "need a password to log in to the remote machine.  Then a command similar to "
 "this should work:"
 msgstr ""
-"SSH gadījumā jāpārliecinās, ka ssh-agent ir iestatīts tā, lai pieteikšanās "
-"attālajā datorā nebūtu vajadzīga parole.  Tad vajadzētu darboties šādai "
+"SSH gadījumā jāpārliecinās, ka ssh-agent ir iestatīts tā, lai, pierakstoties "
+"attālajā datorā, nebūtu vajadzīga parole.  Tad vajadzētu darboties šādai "
 "komandai:"
 
 #. type: verbatim
@@ -39877,7 +39877,7 @@ msgstr ""
 #. type: textblock
 #: docs/guestfs-testing.pod:282
 msgid "List all regular files with filenames ending in ‘.png’:"
-msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar ‘.png’:"
+msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar „.png”:"
 
 #. type: verbatim
 #: docs/guestfs-testing.pod:284
@@ -39970,7 +39970,7 @@ msgid ""
 "see the files.  This test is particularly useful if you try it with a "
 "Windows guest."
 msgstr ""
-"Pievienojiet ‘output.img’ kā raw disku esošam viesim.  Pārbaudiet, vai "
+"Pievienojiet „output.img” kā raw disku esošam viesim.  Pārbaudiet, vai "
 "viesis redz datnes.  Šis tests ir īpaši noderīgs, ja to izmēģināt ar Windows "
 "viesi."
 
@@ -53204,7 +53204,7 @@ msgid ""
 "For the C<rbd> protocol only, this specifies the ‘secret’ to use when "
 "connecting to the remote device.  It must be base64 encoded."
 msgstr ""
-"Tikai protokolam C<rbd> tas norāda ‘noslēpumu’, ko izmantot, savienojoties "
+"Tikai protokolam C<rbd> tas norāda „noslēpumu”, ko izmantot, savienojoties "
 "ar attālo ierīci.  Tam jābūt kodētam ar base64."
 
 #. type: textblock
@@ -55806,7 +55806,7 @@ msgstr ""
 #. type: textblock
 #: fish/guestfish-actions.pod:1421 lib/guestfs-actions.pod:2413
 msgid "This will Enable extended inode refs."
-msgstr "Tas iespējos paplašinātās inode atsauces."
+msgstr "Tas iespējos paplašinātās i-mezglu atsauces."
 
 #. type: =head2
 #: fish/guestfish-actions.pod:1426
@@ -57960,8 +57960,8 @@ msgid ""
 "Download a file given its inode from the disk partition (eg. F</dev/sda1>) "
 "and save it as F<filename> on the local machine."
 msgstr ""
-"Lejupielādēt datni pēc tās inode no diska nodalījuma (piem., F</dev/sda1>) "
-"un saglabāt to kā F<filename> lokālajā datorā."
+"Lejupielādēt datni pēc tās i-mezgla no diska nodalījuma (piem., F</dev/"
+"sda1>) un saglabāt to kā F<filename> lokālajā datorā."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:2296 lib/guestfs-actions.pod:4044
@@ -58035,7 +58035,7 @@ msgid ""
 "inode caches.  The parameter C<whattodrop> tells the kernel what precisely "
 "to drop, see L<https://linux-mm.org/Drop_Caches>"
 msgstr ""
-"Tas liek viesa kodolam atmest savu lapu kešatmiņu un/vai dentry un inode "
+"Tas liek viesa kodolam atmest savu lapu kešatmiņu un/vai dentry un i-mezglu "
 "kešatmiņas.  Parametrs C<whattodrop> norāda kodolam, ko tieši atmest, "
 "skatiet L<https://linux-mm.org/Drop_Caches>"
 
@@ -58153,7 +58153,7 @@ msgid ""
 "Assume an answer of ‘yes’ to all questions; allows e2fsck to be used non-"
 "interactively."
 msgstr ""
-"Pieņemt atbildi ‘jā’ uz visiem jautājumiem; ļauj izmantot e2fsck "
+"Pieņemt atbildi „jā” uz visiem jautājumiem; ļauj izmantot e2fsck "
 "neinteraktīvi."
 
 #. type: textblock
@@ -58175,7 +58175,7 @@ msgid ""
 "Open the filesystem readonly and assume an answer of ‘no’ to all questions; "
 "allows e2fsck to be used non-interactively."
 msgstr ""
-"Atvērt datņu sistēmu tikai lasīšanai un pieņemt atbildi ‘nē’ uz visiem "
+"Atvērt datņu sistēmu tikai lasīšanai un pieņemt atbildi „nē” uz visiem "
 "jautājumiem; ļauj izmantot e2fsck neinteraktīvi."
 
 #. type: textblock
@@ -59369,7 +59369,7 @@ msgstr "'h'"
 #. type: textblock
 #: fish/guestfish-actions.pod:2908 lib/guestfs-actions.pod:4850
 msgid "Shadow inode (Solaris)"
-msgstr "Ēnu inode (Solaris)"
+msgstr "Ēnu i-mezgls (Solaris)"
 
 #. type: =item
 #: fish/guestfish-actions.pod:2910 lib/guestfs-actions.pod:4852
@@ -59643,7 +59643,7 @@ msgstr ""
 #. type: textblock
 #: fish/guestfish-actions.pod:3017 lib/guestfs-actions.pod:5019
 msgid "Searches all the entries associated with the given inode."
-msgstr "Meklē visus ar doto inode saistītos ierakstus."
+msgstr "Meklē visus ar doto i-mezglu saistītos ierakstus."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:3019 lib/guestfs-actions.pod:5021
@@ -60161,9 +60161,9 @@ msgid ""
 "(described below).  The string may be empty, indicating that no file "
 "attributes are set for this file."
 msgstr ""
-"Atribūti ir ar katru inode saistīta bitu kopa, kas ietekmē datnes uzvedību.  "
-"Atribūti tiek atgriezti kā burtu virkne (aprakstīta tālāk).  Virkne var būt "
-"tukša, norādot, ka šai datnei nav iestatītu datnes atribūtu."
+"Atribūti ir ar katru i-mezglu saistīta bitu kopa, kas ietekmē datnes "
+"uzvedību.  Atribūti tiek atgriezti kā burtu virkne (aprakstīta tālāk).  "
+"Virkne var būt tukša, norādot, ka šai datnei nav iestatītu datnes atribūtu."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:3225 fish/guestfish-actions.pod:8448
@@ -60407,7 +60407,7 @@ msgid ""
 "most commonly used by NFS servers."
 msgstr ""
 "Tas atgriež datnes ext2 paaudzi.  Paaudze (ko agrāk sauca par „versiju”) ir "
-"ar inode saistīts skaitlis.  To visbiežāk izmanto NFS serveri."
+"ar i-mezglu saistīts skaitlis.  To visbiežāk izmanto NFS serveri."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:3333 lib/guestfs-actions.pod:5475
@@ -65906,8 +65906,8 @@ msgid ""
 "The key is not necessarily a block device. It may also be an opaque "
 "‘mountable’ string which can be passed to L</mount>."
 msgstr ""
-"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga ‘montējamā "
-"objekta’ virkne, ko var nodot L</mount>."
+"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga „montējamā "
+"objekta” virkne, ko var nodot L</mount>."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:5722 lib/guestfs-actions.pod:9185
@@ -68114,8 +68114,8 @@ msgid ""
 "This passes the I<-I> parameter to the external L<mke2fs(8)> program which "
 "sets the inode size (only for ext2/3/4 filesystems at present)."
 msgstr ""
-"Tas nodod ārējai programmai L<mke2fs(8)> parametru I<-I>, kas iestata inode "
-"izmēru (pašlaik tikai ext2/3/4 datņu sistēmām)."
+"Tas nodod ārējai programmai L<mke2fs(8)> parametru I<-I>, kas iestata i-"
+"mezgla izmēru (pašlaik tikai ext2/3/4 datņu sistēmām)."
 
 #. type: =item
 #: fish/guestfish-actions.pod:6694 lib/guestfs-actions.pod:10720
@@ -68757,7 +68757,7 @@ msgstr ""
 "dev/sda>, F</dev/sdb> un tā tālāk, secībā, kādā tās tika pievienotas "
 "viesim.  Ja šajās bloku ierīcēs ir nodalījumi, tiem būs parastie nosaukumi "
 "(piem., F</dev/sda1>).  Var izmantot arī LVM F</dev/VG/LV> stila nosaukumus "
-"vai ‘montējamo objektu’ virknes, ko atgriež L</list-filesystems> vai L</"
+"vai „montējamo objektu” virknes, ko atgriež L</list-filesystems> vai L</"
 "inspect-get-mountpoints>."
 
 #. type: textblock
@@ -69358,7 +69358,7 @@ msgid ""
 "Download a file given its inode from a NTFS filesystem and save it as "
 "F<filename> on the local machine."
 msgstr ""
-"Lejupielādēt datni pēc tā inode no NTFS datņu sistēmas un saglabāt to kā "
+"Lejupielādēt datni pēc tās i-mezgla no NTFS datņu sistēmas un saglabāt to kā "
 "F<filename> lokālajā datorā."
 
 #. type: textblock
@@ -69637,7 +69637,7 @@ msgid ""
 "handle."
 msgstr ""
 "Parsēt programmas vidi un atbilstoši iestatīt karogus rokturī.  Piemēram, ja "
-"C<LIBGUESTFS_DEBUG=1>, rokturī tiek iestatīts karogs ‘verbose’."
+"C<LIBGUESTFS_DEBUG=1>, rokturī tiek iestatīts karogs „verbose”."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:7342
@@ -69683,7 +69683,7 @@ msgid ""
 msgstr ""
 "Parsēt virkņu sarakstu argumentā C<environment> un atbilstoši iestatīt "
 "karogus rokturī.  Piemēram, ja sarakstā ir virkne C<LIBGUESTFS_DEBUG=1>, "
-"rokturī tiek iestatīts karogs ‘verbose’."
+"rokturī tiek iestatīts karogs „verbose”."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:7359
@@ -72355,7 +72355,8 @@ msgid ""
 "This sets or clears the file attributes C<attrs> associated with the inode "
 "F<file>."
 msgstr ""
-"Tas iestata vai notīra ar inode F<file> saistītos datnes atribūtus C<attrs>."
+"Tas iestata vai notīra ar i-mezglu F<file> saistītos datnes atribūtus "
+"C<attrs>."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:8435
@@ -72374,12 +72375,12 @@ msgid ""
 "listed are set in the inode."
 msgstr ""
 "Ja neobligātā Būla parametra C<clear> nav vai tas ir false, uzskaitītie "
-"C<attrs> tiek iestatīti inode."
+"C<attrs> tiek iestatīti i-mezglā."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:8442 lib/guestfs-actions.pod:13752
 msgid "If C<clear> is true, then the C<attrs> listed are cleared in the inode."
-msgstr "Ja C<clear> ir true, uzskaitītie C<attrs> tiek notīrīti inode."
+msgstr "Ja C<clear> ir true, uzskaitītie C<attrs> tiek notīrīti i-mezglā."
 
 #. type: textblock
 #: fish/guestfish-actions.pod:8445 lib/guestfs-actions.pod:13755
@@ -73575,9 +73576,9 @@ msgid ""
 "tell it."
 msgstr ""
 "C<cyls>, C<heads> un C<sectors> ir cilindru, galviņu un sektoru skaits "
-"ierīcē, kas tiek nodoti tieši L<sfdisk(8)> kā parametri I<-C>, I<-H> un I<-"
-"S>.  Ja kādam no tiem nododat C<0>, atbilstošais parametrs tiek izlaists.  "
-"Parasti ‘lieliem’ diskiem tiem var vienkārši nodot C<0>, bet maziem "
+"ierīcē, kas tiek nodoti tieši L<sfdisk(8)> kā parametri I<-C>, I<-H> un I<-S>"
+".  Ja kādam no tiem nododat C<0>, atbilstošais parametrs tiek izlaists.  "
+"Parasti „lieliem” diskiem tiem var vienkārši nodot C<0>, bet maziem "
 "(disketes izmēra) diskiem L<sfdisk(8)> (precīzāk, kodols) nevar noteikt "
 "pareizo ģeometriju, un tā būs jānorāda."
 
@@ -76931,7 +76932,7 @@ msgid ""
 "possible to compress the filesystem more effectively."
 msgstr ""
 "Tas izpilda programmu I<zerofree> ierīcei C<device>.  Šī programma apgalvo, "
-"ka aizpilda ar nullēm neizmantotos inode un diska blokus ext2/3 datņu "
+"ka aizpilda ar nullēm neizmantotos i-mezglus un diska blokus ext2/3 datņu "
 "sistēmā, tādējādi ļaujot datņu sistēmu saspiest efektīvāk."
 
 #. type: textblock
@@ -81146,7 +81147,7 @@ msgid ""
 "Using the C<run> (or C<launch>) command remotely in a command substitution "
 "context hangs, ie. don't do (note the backquotes):"
 msgstr ""
-"Komandas C<run> (vai C<launch>) izmantošana attāli komandu aizstāšanas "
+"Komandas C<run> (vai C<launch>) izmantošana attālināti komandu aizstāšanas "
 "kontekstā uzkaras, t. i., nedariet šādi (ņemiet vērā atpakaļpēdiņas):"
 
 #. type: verbatim
@@ -83791,7 +83792,7 @@ msgstr "B<-o> B<use_ino>"
 #. type: textblock
 #: fuse/guestmount.pod:331
 msgid "Preserve inode numbers from the underlying filesystem."
-msgstr "Saglabāt pamatā esošās datņu sistēmas inode numurus."
+msgstr "Saglabāt pamatā esošās datņu sistēmas i-mezgla numurus."
 
 #. type: textblock
 #: fuse/guestmount.pod:333
@@ -83800,8 +83801,9 @@ msgid ""
 "you see in L<stat(2)>, C<ls -i> etc aren't the inode numbers of the "
 "underlying filesystem."
 msgstr ""
-"Bez šīs opcijas FUSE izdomā savus inode numurus.  Inode numuri, ko redzat "
-"L<stat(2)>, C<ls -i> u. c., nav pamatā esošās datņu sistēmas inode numuri."
+"Bez šīs opcijas FUSE izdomā savus i-mezgla numurus.  I-mezgla numuri, ko "
+"redzat L<stat(2)>, C<ls -i> u. c., nav pamatā esošās datņu sistēmas i-mezgla "
+"numuri."
 
 #. type: textblock
 #: fuse/guestmount.pod:337
@@ -83812,7 +83814,7 @@ msgid ""
 msgstr ""
 "B<Ņemiet vērā>, ka šī opcija ir potenciāli bīstama, ja pamatā esošā datņu "
 "sistēma sastāv no vairākiem montēšanas punktiem, jo caur FUSE var parādīties "
-"dublēti inode numuri.  Šīs opcijas izmantošana var mulsināt dažu "
+"dublēti i-mezgla numuri.  Šīs opcijas izmantošana var mulsināt dažu "
 "programmatūru."
 
 #. type: =item
@@ -97039,8 +97041,8 @@ msgid ""
 "The key is not necessarily a block device. It may also be an opaque "
 "‘mountable’ string which can be passed to C<guestfs_mount>."
 msgstr ""
-"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga ‘montējamā "
-"objekta’ virkne, ko var nodot C<guestfs_mount>."
+"Atslēga ne vienmēr ir bloku ierīce. Tā var būt arī necaurspīdīga „montējamā "
+"objekta” virkne, ko var nodot C<guestfs_mount>."
 
 #. type: textblock
 #: lib/guestfs-actions.pod:9189
@@ -99901,7 +99903,7 @@ msgstr ""
 "dev/sda>, F</dev/sdb> un tā tālāk, secībā, kādā tās tika pievienotas "
 "viesim.  Ja šajās bloku ierīcēs ir nodalījumi, tiem būs parastie nosaukumi "
 "(piem., F</dev/sda1>).  Var izmantot arī LVM F</dev/VG/LV> stila nosaukumus "
-"vai ‘montējamo objektu’ virknes, ko atgriež C<guestfs_list_filesystems> vai "
+"vai „montējamo objektu” virknes, ko atgriež C<guestfs_list_filesystems> vai "
 "C<guestfs_inspect_get_mountpoints>."
 
 #. type: textblock
@@ -112240,7 +112242,7 @@ msgstr "ISCSI"
 #. type: textblock
 #: lib/guestfs.pod:755
 msgid "Libguestfs can access iSCSI disks remotely."
-msgstr "Libguestfs var attāli piekļūt iSCSI diskiem."
+msgstr "Libguestfs var attālināti piekļūt iSCSI diskiem."
 
 #. type: textblock
 #: lib/guestfs.pod:757
@@ -112289,7 +112291,7 @@ msgstr "TĪKLA BLOKU IERĪCE"
 #. type: textblock
 #: lib/guestfs.pod:773
 msgid "Libguestfs can access Network Block Device (NBD) disks remotely."
-msgstr "Libguestfs var attāli piekļūt Network Block Device (NBD) diskiem."
+msgstr "Libguestfs var attālināti piekļūt Network Block Device (NBD) diskiem."
 
 #. type: verbatim
 #: lib/guestfs.pod:778
